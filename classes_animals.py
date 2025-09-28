@@ -67,3 +67,24 @@ class Mouse:
         self.has_cheese = False
         print(f'{self.nickname} stored the cheese.')
 
+
+class Cow:
+    def __init__(self):
+        self.name = 'Daisy'
+        self.nickname = 'Spot'
+        self.cry = '*Mooo*'
+        self.milk = 0
+
+    def speak(self):
+        print(self.cry)
+
+    def milk_cow(self):
+        self.milk = 0
+        print('What a relief.')
+
+    def produce_milk(self):
+        self.milk += 10
+        print(f'I have produced {self.milk} milk.')
+        if self.milk == 30:
+            self.milk_cow()
+
